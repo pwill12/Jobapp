@@ -63,9 +63,12 @@ const Leftsection = styled.div`
 `;
 
 const ImgContain = styled.div`
-  // background-color: lightgrey;
+  background-color: lightgrey;
   max-height: 70px;
-  max-width: 60px;
+  max-width: 70px;
+  min-width: 70px;
+  min-height: 70px;
+  border-radius: 10px;
   padding: 10px;
   display: flex;
   align-items: center;
@@ -78,11 +81,16 @@ const ImgContain = styled.div`
 
 const ImgCon = styled.img`
   max-height: 70px;
-  max-width: 60px;
+  max-width: 70px;
+  min-width: 70px;
+  min-height: 70px;
+  // object-fit: cover;
+  border-radius: 10px;
   ${Mobile({
   maxWidth: "60px",
   maxHeight: "55px",
-})}
+  minWidth: "60px",
+  minHeight: "55px"})}
 `;
 
 const Title = styled.div`

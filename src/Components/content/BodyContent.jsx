@@ -24,6 +24,7 @@ const Container = styled.div`
 `;
 const Left = styled.div`
   margin-left: 30px;
+  // background-color: black;
   ${"" /* margin-bottom: 50px; */}
   ${"" /* flex: 1; */}
   width: 50%;
@@ -39,13 +40,13 @@ const Find = styled.h1`
   font-size: 50px;
   font-weight: 700;
   font-family: "Roboto", sans-serif;
-  margin: 20px 0px;
+  // margin: 20px 0px;
   ${Mobile({ fontSize: "31px", margin: "10px 0px" })}
 `;
 const Desc = styled.p`
   ${"" /* word-wrap: break-word; */}
   font-size: 20px;
-  margin-bottom: 20px;
+  // margin-bottom: 20px;
   ${Mobile({ fontSize: "17px" })}
 `;
 const Right = styled.div`
@@ -62,7 +63,8 @@ const ImgCon = styled.img`
 
 const Wrapper = styled.div`
   display: flex;
-  padding: 40px 120px;
+  // padding: 40px 120px;
+  padding: 0px 120px;
   justify-content: center;
   margin: auto;
   align-items: center;
@@ -101,12 +103,12 @@ const Trust = styled.p`
 `;
 const Companies = styled.div`
   width: 100%;
-  margin-top: 20px;
+  // margin-top: 20px;
 `;
 const Company = styled.img`
   ${"" /* margin-right: 10px; */}
   margin-right: 13px;
-  margin-bottom: 12px;
+  // margin-bottom: 12px;
   width: 130px;
   ${Mobile({ width: "100px", marginBottom: "15px" })}
 `;

@@ -69,7 +69,7 @@ const Navbar = () => {
                   <Button variant='text'>For Employers</Button>
                 </NavLink>
                 <NavLink to="/login" className='login'>
-                  <Button variant='outlined'>Login</Button>
+                  <Button variant='outlined' color='success'>Login</Button>
                 </NavLink>
               </>
           }

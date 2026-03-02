@@ -12,11 +12,11 @@ const Cont = styled.div`
 
 const Container = styled.div`
   padding: 0px;
-  ${"" /* margin-top: -15px; */}
-  height: 95vh;
+  margin-top: 40px;
+  // height: 100vh;
   display: flex;
   align-items: center;
-  margin-top: 60px;
+  // margin-top: 50px;
   ${"" /* justify-content: center; */}
   ${Mobile({
     padding: "10px",
@@ -26,7 +26,7 @@ const Container = styled.div`
   })}
 `;
 const Left = styled.div`
-  margin-left: 30px;
+  // margin-left: 30px;
   ${"" /* margin-bottom: 50px; */}
   ${"" /* flex: 1; */}
   width: 50%;
@@ -57,8 +57,8 @@ const Right = styled.div`
   ${Mobile({ display: "none" })}
 `;
 const ImgCon = styled.img`
-  width: 80%;
-  height: 80vh;
+  width: 90%;
+  height: 95vh;
   margin-left: 90px;
   image-fit: cover ${"" /* ${Mobile({display: 'none'})} */};
 `;
@@ -67,9 +67,10 @@ const Wrapper = styled.div`
   display: flex;
   padding: 30px 130px;
   justify-content: center;
-  margin: auto;
+  // margin: auto;
   align-items: center;
-  ${Mobile({ justifyContent: "start", padding: "20px" })}
+  background-color: #f1f0fe;
+  ${Mobile({ justifyContent: "start", padding: "0px" })}
 `;
 
 const Button = styled.div`
