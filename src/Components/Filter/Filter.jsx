@@ -27,7 +27,7 @@ const Container = styled.div`
 `;
 
 const Section = styled.div`
-  padding: 50px 150px;
+  padding: 60px 120px;
   display: flex;
   ${Mobile({
   flexDirection: "column",
@@ -38,12 +38,11 @@ const Section = styled.div`
 
 const Left = styled.div`
   display: flex;
-  flex: 0.7;
-  ${"" /* width: 50%; */}
-  background-color: white;
-  width: 1vw;
+  // flex: 1;
+  // width: 50%;
+  width: 25%;
   height: 50vh;
-  position: -webkit-sticky;
+  // position: -webkit-sticky;
   position: sticky;
   top: 0;
   ${Mobile({
@@ -57,11 +56,20 @@ const Left = styled.div`
 `;
 
 const LeftCon = styled.div`
-  padding: 35px;
-  text-align: left;
-  // width: 10vw;
+  // padding: 35px;
+  // text-align: left;
+  text-align: center;
+  margin: auto;
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 100%;
+  // height: 100%;
   ${Mobile({
-  width: "",
+  width: "100%",
   textAlign: "center",
   display: "flex",
   flexDirection: "column",
@@ -80,8 +88,8 @@ const Header = styled.h2`
 
 const Right = styled.div`
   display: flex;
-  flex: 2;
-  ${"" /* align-items: center; */}
+  // flex: 1;
+  width: 70%;
   margin-left: 20px;
   ${Mobile({
   margin: "0px",
@@ -227,7 +235,8 @@ function Filter({ tags }) {
       <Section>
         <Left>
           <LeftCon>
-            <Header> Filter Jobs</Header> <Search placeholder="Search" />
+            <Header> Filter Jobs</Header>
+            <Search placeholder="Search" />
             <Selectbtn1>
               <BasicSelect />
             </Selectbtn1>
@@ -243,9 +252,12 @@ function Filter({ tags }) {
           <RightCon>
             <JobList>
               <Job> JobList </Job>{" "}
-              <SelectDetail>
+              <Selectbtn1>
+                <BasicSelect />
+              </Selectbtn1>
+              {/* <SelectDetail>
                 <MultipleSelectChip />
-              </SelectDetail>{" "}
+              </SelectDetail>{" "} */}
             </JobList>{" "}
             <JobCon>
               <Jobitems tags={tags} filters={myfilter} />{" "}

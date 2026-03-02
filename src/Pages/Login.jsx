@@ -16,7 +16,7 @@ const Con = styled.div`
 
 const Container = styled.div`
   width: 100vw;
-  height: 88vh;
+  height: 100vh;
   // background-color: rgb(240, 241, 245);
   display: flex;
   align-items: center;
@@ -40,7 +40,7 @@ const Wrapper = styled.div`
   ${"" /* height: 70vh; */}
   padding: 20px;
   background-color: white;
-  ${Mobile({ width: "100%", borderRadius: "5px" })}
+  ${Mobile({ width: "90%", borderRadius: "10px" })}
 `;
 
 const Title = styled.h1`

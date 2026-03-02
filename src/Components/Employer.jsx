@@ -3,30 +3,31 @@ import styled from 'styled-components';
 import Aos from "aos";
 import "aos/dist/aos.css";
 import { Mobile } from '../Mobile';
+import { Link } from 'react-router-dom';
 
 const Cont = styled.div`
   padding: 0px 20px;
-  background-color: #f1f0fe;
+  // background-color: #f1f0fe;
 
 `
 
 const Container = styled.div`
   padding: 0px;
-  ${"" /* margin-top: -15px; */}
-  height: 95vh;
+  margin-top: 40px;
+  // height: 100vh;
   display: flex;
   align-items: center;
-  margin-top: 60px;
+  // margin-top: 50px;
   ${"" /* justify-content: center; */}
   ${Mobile({
-    padding: "10px",
-    height: "90vh",
-    marginTop: "0px",
-    overflow: "hidden",
-  })}
+  padding: "10px",
+  height: "70vh",
+  marginTop: "0px",
+  overflow: "hidden",
+})}
 `;
 const Left = styled.div`
-  margin-left: 30px;
+  // margin-left: 30px;
   ${"" /* margin-bottom: 50px; */}
   ${"" /* flex: 1; */}
   width: 50%;
@@ -57,8 +58,8 @@ const Right = styled.div`
   ${Mobile({ display: "none" })}
 `;
 const ImgCon = styled.img`
-  width: 80%;
-  height: 80vh;
+  width: 90%;
+  height: 95vh;
   margin-left: 90px;
   image-fit: cover ${"" /* ${Mobile({display: 'none'})} */};
 `;
@@ -67,9 +68,10 @@ const Wrapper = styled.div`
   display: flex;
   padding: 30px 130px;
   justify-content: center;
-  margin: auto;
+  // margin: auto;
   align-items: center;
-  ${Mobile({ justifyContent: "start", padding: "20px" })}
+  // background-color: #f1f0fe;
+  ${Mobile({ justifyContent: "start", padding: "0px" })}
 `;
 
 const Button = styled.div`
@@ -88,8 +90,8 @@ const Btn1 = styled.button`
 `;
 const Btn2 = styled.button`
   border: none;
-  color: grey;
-  background-color: white;
+  color: white;
+  background-color: black;
   width: 200px;
   padding: 10px;
   border-radius: 7px;
@@ -114,41 +116,43 @@ const Company = styled.img`
 `;
 
 function Employers() {
-    useEffect(() => {
-        Aos.init({ duration: 2200 });
-      }, []);
+  useEffect(() => {
+    Aos.init({ duration: 2200 });
+  }, []);
   return (
     <Cont>
-    <Container>
-      <Wrapper>
-        <Left data-aos="fade-right">
-          {/* <Title>4536+ Jobs listed</Title> */}
-          <Find>Find The Right <span style={{color: 'blue'}}>Developer</span> For Your Company</Find>
-          <Desc>
-            Lorem ipsum dolor sit cum explicabo id? Quibusdam, itaque doloribus.
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit
-            optio voluptatum, ullam magnam nulla placeat. Lorem ipsum dolor sit
-            amet consectetur adipisicing elit. Quas, fugiat.
-          </Desc>
-          <Button>
-            <Btn2>Post a Job</Btn2>
-          </Button>
-          <Trusted>
-            <Trust>Trusted by 1500+ companies and business</Trust>
-          </Trusted>
-          <Companies>
-            <Company src="images/logo-03.png" />
-            <Company src="images/logo-06.png" />
-            <Company src="images/logo-05.png" />
-            <Company src="images/logo-01.png" />
-            <Company src="images/logo-04.png" />
-          </Companies>
-        </Left>
-        <Right data-aos="fade-left">
-          <ImgCon src="images/content-2-img1-49c00e1046a5bc3a8ec2a1342bd07f5b.png" />
-        </Right>
-      </Wrapper>
-    </Container>
+      <Container>
+        <Wrapper>
+          <Left data-aos="fade-right">
+            {/* <Title>4536+ Jobs listed</Title> */}
+            <Find>Find The Right <span style={{ color: 'blue' }}>Developer</span> For Your Company</Find>
+            <Desc>
+              Lorem ipsum dolor sit cum explicabo id? Quibusdam, itaque doloribus.
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit
+              optio voluptatum, ullam magnam nulla placeat. Lorem ipsum dolor sit
+              amet consectetur adipisicing elit. Quas, fugiat.
+            </Desc>
+            {/* <Button> */}
+              <Link to={"/post-job"}>
+                <Btn2>Post a Job</Btn2>
+              </Link>
+            {/* </Button> */}
+            <Trusted>
+              <Trust>Trusted by 1500+ companies and business</Trust>
+            </Trusted>
+            <Companies>
+              <Company src="images/logo-03.png" />
+              <Company src="images/logo-06.png" />
+              <Company src="images/logo-05.png" />
+              <Company src="images/logo-01.png" />
+              <Company src="images/logo-04.png" />
+            </Companies>
+          </Left>
+          <Right data-aos="fade-left">
+            <ImgCon src="images/content-2-img1-49c00e1046a5bc3a8ec2a1342bd07f5b.png" />
+          </Right>
+        </Wrapper>
+      </Container>
     </Cont>
   )
 }
